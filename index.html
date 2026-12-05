@@ -1,218 +1,150 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
-
+<html lang="en">
 <head>
-	<meta name="generator" content="Hugo 0.133.1"><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>HirschDaniel</title>
-
-<meta name="description" content="">
-<meta name="author" content="">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daniel Hirsch</title>
+<meta name="description" content="Software engineer and YouTuber. I build things from scratch in C, from a ray tracer to a Linux kernel driver, and I take software apart to see how it works. Videos, my C course and contact.">
 <link rel="canonical" href="https://hirschdaniel.com/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.5b71b2aca370fdb25752b71b1c60d83f6a65c8509d2649f3f6e2c16d0c255eb9.css" integrity="sha256-W3GyrKNw/bJXUrcbHGDYP2plyFCdJknz9uLBbQwlXrk=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://hirschdaniel.com/favicon.ico">
-<link rel="icon" type="image/png" sizes="16x16" href="https://hirschdaniel.com/favicon-16x16.png">
-<link rel="icon" type="image/png" sizes="32x32" href="https://hirschdaniel.com/favicon-32x32.png">
-<link rel="apple-touch-icon" href="https://hirschdaniel.com/apple-touch-icon.png">
-<link rel="mask-icon" href="https://hirschdaniel.com/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" type="application/rss+xml" href="https://hirschdaniel.com/index.xml">
-<link rel="alternate" hreflang="en" href="https://hirschdaniel.com/">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-</noscript>
-  
-
-<meta property="og:title" content="HirschDaniel" />
-<meta property="og:description" content="" />
-<meta property="og:type" content="website" />
-<meta property="og:url" content="https://hirschdaniel.com/" />
-
-<meta name="twitter:card" content="summary"/>
-<meta name="twitter:title" content="HirschDaniel"/>
-<meta name="twitter:description" content=""/>
-
+<meta name="theme-color" content="#1b1b1b">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/jetbrains-mono.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://hirschdaniel.com/">
+<meta property="og:title" content="Daniel Hirsch">
+<meta property="og:description" content="I build things from scratch in C and take software apart to see how it works. Videos, my C course and contact.">
+<meta property="og:image" content="https://hirschdaniel.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "HirschDaniel",
-  "url": "https://hirschdaniel.com/",
-  "description": "",
-  "thumbnailUrl": "https://hirschdaniel.com/favicon.ico",
-  "sameAs": [
-      "https://www.youtube.com/@HirschDaniel", "https://www.patreon.com/HirschDaniel", "mailto://contact@hirschdaniel.com", "/gpg/"
-  ]
-}
+{"@context":"https://schema.org","@type":"Person","name":"Daniel Hirsch","url":"https://hirschdaniel.com/","image":"https://hirschdaniel.com/img/daniel.webp","jobTitle":"Software Engineer","email":"mailto:contact@hirschdaniel.com","sameAs":["https://www.youtube.com/@HirschDaniel","https://www.patreon.com/HirschDaniel","https://hirschdaniel.gumroad.com/"]}
 </script>
+<script src="/site.js" defer></script>
 </head>
-
-<body class="list dark" id="top">
-<script>
-    if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    }
-
-</script>
-
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://hirschdaniel.com/" accesskey="h" title="HirschDaniel (Alt + H)">HirschDaniel</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://hirschdaniel.com/blog/" title="Blog">
-                    <span>Blog</span>
-                </a>
-            </li>
-        </ul>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="tmux">
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <ul class="wins">
+        <li class="home"><a class="win" href="/#top" data-w="top"><b>0</b><span>home</span></a></li>
+        <li><a class="win" href="/#videos" data-w="videos"><b>1</b><span>videos</span></a></li>
+        <li><a class="win" href="/#course" data-w="course"><b>2</b><span>course</span></a></li>
+        <li><a class="win" href="/#contact" data-w="contact"><b>3</b><span>contact</span></a></li>
+      </ul>
     </nav>
+    <span class="clock" aria-hidden="true"></span>
+    <a class="tab" href="https://www.youtube.com/@HirschDaniel">youtube</a>
+  </div>
 </header>
-<main class="main"><div class="profile">
-    <div class="profile_inner">
-        <img draggable="false" src="https://hirschdaniel.com/profile/profile-pic-4.jpg" alt="Daniel Hirsch profile picture" title="Daniel Hirsch profile picture"
-            height="160" width="160" />
-        <h1>Hi, I am Daniel Hirsch. 🧑🏼‍💻</h1>
-        <span>Software Engineer, Experimental Coder, and Content Creator.</span><div class="social-icons" >
-    <a href="https://www.youtube.com/@HirschDaniel" target="_blank" rel="noopener noreferrer me"
-        title="YouTube">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="red" stroke-width="2"
-    stroke-linecap="round" stroke-linejoin="round">
-    <path
-        d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z">
-    </path>
-    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
-</svg>
-    </a>
-    <a href="https://www.patreon.com/HirschDaniel" target="_blank" rel="noopener noreferrer me"
-        title="Patreon">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" fill="currentColor" stroke="currentColor" stroke-width="2"
-    stroke-linecap="round" stroke-linejoin="round">
-<path class="st0" d="M1033.05,324.45c-0.19-137.9-107.59-250.92-233.6-291.7c-156.48-50.64-362.86-43.3-512.28,27.2
-    C106.07,145.41,49.18,332.61,47.06,519.31c-1.74,153.5,13.58,557.79,241.62,560.67c169.44,2.15,194.67-216.18,273.07-321.33
-    c55.78-74.81,127.6-95.94,216.01-117.82C929.71,603.22,1033.27,483.3,1033.05,324.45z"/>
-</svg>
-    </a>
-    <a href="mailto://contact@hirschdaniel.com" target="_blank" rel="noopener noreferrer me"
-        title="Email">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 21" fill="none" stroke="currentColor" stroke-width="2"
-    stroke-linecap="round" stroke-linejoin="round">
-    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-    <polyline points="22,6 12,13 2,6"></polyline>
-</svg>
-    </a>
-    <a href="/gpg/" target="_blank" rel="noopener noreferrer me"
-        title="Gpg">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-    stroke-linecap="round" stroke-linejoin="round">
-    <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
-    <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
-</svg>
-    </a>
-</div>
 
+<main id="main">
+  <section class="hero" data-w="top">
+    <div class="wrap">
+      <div class="intro">
+        <div>
+          <h1>Daniel Hirsch</h1>
+          <p class="lead">Software engineer from Germany. On YouTube I build things from scratch in C, from a ray tracer to a Linux kernel driver, and I take software apart to see how it works.</p>
+          <div class="ctas">
+            <a class="btn pink" href="https://www.youtube.com/@HirschDaniel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Watch on YouTube</a>
+            <a class="btn ghost" href="#course">Learn C with my course</a>
+          </div>
+        </div>
+        <dl class="figs">
+          <div><dt>82K</dt><dd>subscribers</dd></div>
+          <div><dt>4.6M</dt><dd>views</dd></div>
+          <div><dt>222</dt><dd>videos</dd></div>
+        </dl>
+      </div>
+
+      <div class="top3">
+        <div class="row-head"><h2>Most watched</h2></div>
+        <ul class="grid">
+          <li><a class="vid" href="https://www.youtube.com/watch?v=FkEh4B5CKfI"><div class="shot"><img src="/img/v/FkEh4B5CKfI.webp" width="800" height="450" alt=""></div><h3>How to Crack any Software</h3><p>793K views</p></a></li>
+          <li><a class="vid" href="https://www.youtube.com/watch?v=2BLRLuczykM"><div class="shot"><img src="/img/v/2BLRLuczykM.webp" width="800" height="450" alt=""></div><h3>Coding Ray Tracing in C</h3><p>520K views</p></a></li>
+          <li><a class="vid" href="https://www.youtube.com/watch?v=sItRLFjbqvo"><div class="shot"><img src="/img/v/sItRLFjbqvo.webp" width="800" height="450" alt=""></div><h3>Coding an Image Viewer in Pure C</h3><p>391K views</p></a></li>
+        </ul>
+      </div>
     </div>
-</div>
+  </section>
 
-    </main>
-    
-<footer class="footer">
-        <span>&copy; 2025 <a href="https://hirschdaniel.com/">HirschDaniel</a></span> · 
-	<span><a href="https://hirschdaniel.com/imprint">Imprint</a></span>
+  <section class="videos" id="videos" data-w="videos">
+    <div class="wrap">
+      <div class="row-head">
+        <h2>More from the channel</h2>
+        <a class="more" href="https://www.youtube.com/@HirschDaniel/videos">All 222 videos →</a>
+      </div>
+      <ul class="grid">
+        <li><a class="vid" href="https://www.youtube.com/watch?v=2kxI85hFj24"><div class="shot"><img src="/img/v/2kxI85hFj24.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Reviewing a Database Concurrency PR</h3><p>236K views</p></a></li>
+        <li><a class="vid" href="https://www.youtube.com/watch?v=sw26Ptkdhuc"><div class="shot"><img src="/img/v/sw26Ptkdhuc.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Coding a Keylogger in Raw C, No Libraries</h3><p>115K views</p></a></li>
+        <li><a class="vid" href="https://www.youtube.com/watch?v=2MJOzYIMTHA"><div class="shot"><img src="/img/v/2MJOzYIMTHA.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Coding My First Linux Kernel Driver in C</h3><p>81K views</p></a></li>
+        <li><a class="vid" href="https://www.youtube.com/watch?v=WmZi1yrOD0Q"><div class="shot"><img src="/img/v/WmZi1yrOD0Q.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Coding an HTTP Server in C</h3><p>74K views</p></a></li>
+        <li><a class="vid" href="https://www.youtube.com/watch?v=JKHmXbCH7vE"><div class="shot"><img src="/img/v/JKHmXbCH7vE.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Coding on NVIDIA GPUs with CUDA C</h3><p>66K views</p></a></li>
+        <li><a class="vid" href="https://www.youtube.com/watch?v=Jv4EbpY2L20"><div class="shot"><img src="/img/v/Jv4EbpY2L20.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Assembly Coding from Scratch</h3><p>40K views</p></a></li>
+      </ul>
+    </div>
+  </section>
 
+  <section class="course" id="course" data-w="course">
+    <div class="wrap">
+      <a href="https://hirschdaniel.gumroad.com/l/c-programming" tabindex="-1" aria-hidden="true"><img class="cover" src="/img/course.webp" width="1000" height="562" alt="" loading="lazy"></a>
+      <div>
+        <h2>No-Nonsense C Programming</h2>
+        <p class="lead">Learn C from zero, clearly and practically. You work in the terminal with real programs and real tools, the same way I use C in my videos. No slides.</p>
+        <dl class="facts">
+          <div><dt>12</dt><dd>video lessons with exercises</dd></div>
+          <div><dt>20–60</dt><dd>minutes per lesson</dd></div>
+          <div><dt>$49</dt><dd>lifetime access</dd></div>
+        </dl>
+        <ul class="learn">
+          <li>How the compiler turns text into a program</li>
+          <li>Programs as stdin → stdout transformers</li>
+          <li>Simple encryption from scratch</li>
+          <li>Low-level file reading and writing</li>
+          <li>Debugging crashes and memory bugs in the terminal</li>
+          <li>Interactive graphics and dynamic memory</li>
+        </ul>
+        <div class="buy">
+          <a class="btn dark" href="https://hirschdaniel.gumroad.com/l/c-programming">Get the course for $49</a>
+          <small>On Gumroad. You also get the course source code and all future lessons.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="end" id="contact" data-w="contact">
+    <div class="wrap">
+      <div>
+        <h2>Support the channel</h2>
+        <p>The videos are free and stay free. If they help you, you can support the channel on Patreon. Supporters get the source code of my YouTube projects.</p>
+        <a class="btn pink" href="https://www.patreon.com/HirschDaniel">Support me on Patreon</a>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <div class="me">
+          <img src="/img/daniel.webp" width="88" height="88" alt="Daniel Hirsch" loading="lazy">
+          <div>
+            <p>Questions, video ideas or business requests? Write to me:</p>
+            <a class="mail" href="mailto:contact@hirschdaniel.com">contact@hirschdaniel.com</a>
+          </div>
+        </div>
+        <div class="fpr"><span>GPG fingerprint</span>256A 7EFB 91EB B3F8 7FF0 5444 14FA DE18 DCE0 CF6A</div>
+        <div class="links"><a href="/gpg/">GPG key</a><a href="/gpg/hirschdaniel.asc" download>Download .asc</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 Daniel Hirsch</span>
+    <nav aria-label="Legal"><a href="/gpg/">GPG key</a><a href="/imprint/">Imprint</a></nav>
+  </div>
 </footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
-</a>
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
 </body>
-
 </html>
