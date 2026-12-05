@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daniel Hirsch</title>
-<meta name="description" content="Software engineer and YouTuber. I build things from scratch in C, from a ray tracer to a Linux kernel driver, and I take software apart to see how it works. Videos, my C course and contact.">
+<meta name="description" content="I am a software engineer. I write spacecraft control software for the European Space Agency and teach pragmatic, no-nonsense engineering: plain code, real tools, C from a blank file.">
 <link rel="canonical" href="https://hirschdaniel.com/">
 <meta name="theme-color" content="#1b1b1b">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -16,13 +16,13 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://hirschdaniel.com/">
 <meta property="og:title" content="Daniel Hirsch">
-<meta property="og:description" content="I build things from scratch in C and take software apart to see how it works. Videos, my C course and contact.">
+<meta property="og:description" content="Pragmatic software engineering, no nonsense. I write spacecraft control software for the European Space Agency and teach C from a blank file.">
 <meta property="og:image" content="https://hirschdaniel.com/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Daniel Hirsch","url":"https://hirschdaniel.com/","image":"https://hirschdaniel.com/img/daniel.webp","jobTitle":"Software Engineer","email":"mailto:contact@hirschdaniel.com","sameAs":["https://www.youtube.com/@HirschDaniel","https://www.patreon.com/HirschDaniel","https://hirschdaniel.gumroad.com/"]}
+{"@context":"https://schema.org","@type":"Person","name":"Daniel Hirsch","url":"https://hirschdaniel.com/","image":"https://hirschdaniel.com/img/daniel.webp","jobTitle":"Software Engineer","email":"mailto:contact@hirschdaniel.com","knowsAbout":["C programming","Low-level programming","Software engineering","Reverse engineering"],"sameAs":["https://www.youtube.com/@HirschDaniel","https://www.patreon.com/HirschDaniel","https://hirschdaniel.gumroad.com/"]}
 </script>
 <script src="/site.js" defer></script>
 </head>
@@ -33,69 +33,95 @@
     <nav aria-label="Sections">
       <ul class="wins">
         <li class="home"><a class="win" href="/#top" data-w="top"><b>0</b><span>home</span></a></li>
-        <li><a class="win" href="/#videos" data-w="videos"><b>1</b><span>videos</span></a></li>
+        <li><a class="win" href="/#approach" data-w="approach"><b>1</b><span>approach</span></a></li>
         <li><a class="win" href="/#course" data-w="course"><b>2</b><span>course</span></a></li>
         <li><a class="win" href="/#contact" data-w="contact"><b>3</b><span>contact</span></a></li>
       </ul>
     </nav>
     <span class="clock" aria-hidden="true"></span>
-    <a class="tab" href="https://www.youtube.com/@HirschDaniel">youtube</a>
   </div>
 </header>
 
 <main id="main">
   <section class="hero" data-w="top">
     <div class="wrap">
-      <div class="intro">
-        <div>
-          <h1>Daniel Hirsch</h1>
-          <p class="lead">Software engineer from Germany. On YouTube I build things from scratch in C, from a ray tracer to a Linux kernel driver, and I take software apart to see how it works.</p>
-          <div class="ctas">
-            <a class="btn pink" href="https://www.youtube.com/@HirschDaniel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Watch on YouTube</a>
-            <a class="btn ghost" href="#course">Learn C with my course</a>
-          </div>
+      <div>
+        <h1>Daniel<br>Hirsch</h1>
+        <p class="lead">I am a software engineer. I write spacecraft control software for the European Space Agency. I teach C and low-level programming with the same approach: plain code, real tools, no nonsense.</p>
+        <div class="ctas">
+          <a class="btn pink" href="#course">Learn C with my course</a>
+          <a class="btn ghost" href="https://www.youtube.com/@HirschDaniel"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 4.5v15a1 1 0 0 0 1.5.86l12.5-7.5a1 1 0 0 0 0-1.72L8.5 3.64A1 1 0 0 0 7 4.5z"/></svg>Videos on YouTube</a>
         </div>
         <dl class="figs">
-          <div><dt>82K</dt><dd>subscribers</dd></div>
-          <div><dt>4.6M</dt><dd>views</dd></div>
-          <div><dt>222</dt><dd>videos</dd></div>
+          <div><dt data-stat="subscribers">82K</dt><dd>YouTube subscribers</dd></div>
+          <div><dt data-stat="views">4.6M</dt><dd>views</dd></div>
+          <div><dt data-stat="videos">222</dt><dd>videos</dd></div>
         </dl>
       </div>
 
-      <div class="top3">
-        <div class="row-head"><h2>Most watched</h2></div>
-        <ul class="grid">
-          <li><a class="vid" href="https://www.youtube.com/watch?v=FkEh4B5CKfI"><div class="shot"><img src="/img/v/FkEh4B5CKfI.webp" width="800" height="450" alt=""></div><h3>How to Crack any Software</h3><p>793K views</p></a></li>
-          <li><a class="vid" href="https://www.youtube.com/watch?v=2BLRLuczykM"><div class="shot"><img src="/img/v/2BLRLuczykM.webp" width="800" height="450" alt=""></div><h3>Coding Ray Tracing in C</h3><p>520K views</p></a></li>
-          <li><a class="vid" href="https://www.youtube.com/watch?v=sItRLFjbqvo"><div class="shot"><img src="/img/v/sItRLFjbqvo.webp" width="800" height="450" alt=""></div><h3>Coding an Image Viewer in Pure C</h3><p>391K views</p></a></li>
-        </ul>
+      <div class="man" aria-label="Manual page hirsch(1)">
+        <div class="page">
+          <div class="man-head"><span>HIRSCH(1)</span><span>User Commands</span><span>HIRSCH(1)</span></div>
+          <h2>NAME</h2>
+          <p>hirsch - pragmatic software engineering, no nonsense</p>
+          <h2>SYNOPSIS</h2>
+          <p><b>hirsch</b> [<b>--from-scratch</b>] [<b>--plain</b>] [<b>--real-tools</b>] <u>problem</u></p>
+          <h2>DESCRIPTION</h2>
+          <p><b>hirsch</b> solves <u>problem</u> in the terminal, with real programs and real tools. No slides, no academic rules, no toy examples.</p>
+          <h2>OPTIONS</h2>
+          <dl>
+            <dt>--from-scratch</dt><dd>Start from a blank file.</dd>
+            <dt>--plain</dt><dd>Use the simplest solution.</dd>
+            <dt>--real-tools</dt><dd>Use the terminal, the compiler and the debugger. Rarely there is a need for an IDE.</dd>
+          </dl>
+          <h2>SEE ALSO</h2>
+          <p><a href="#approach">principles</a>(7), <a href="#course">c-course</a>(1), <a href="https://www.youtube.com/@HirschDaniel">youtube</a>(1)</p>
+          <div class="man-foot"><span>hirschdaniel.com</span><span>December 2026</span><span>HIRSCH(1)</span></div>
+        </div>
+        <p class="less">Manual page hirsch(1) line 1 (press h for help or q to quit)</p>
       </div>
     </div>
   </section>
 
-  <section class="videos" id="videos" data-w="videos">
+  <section class="band" id="approach" data-w="approach">
+    <div class="wrap">
+      <div class="row-head"><h2>How I build software</h2></div>
+      <ul class="rules">
+        <li><h3>Start from a blank file</h3><p>I start from a blank file, also for big things like a ray tracer or a kernel driver. At the end, I have a complete program that I understand end to end.</p></li>
+        <li><h3>Keep it plain</h3><p>Each extra layer is one more thing that can break. This website is just HTML and CSS on free hosting. It has no framework, no build step and no plugins.</p></li>
+        <li><h3>Use the real tools</h3><p>Use the terminal, the compiler, gdb, valgrind and the man pages. Learn them once, then you feel right at home on any machine.</p></li>
+        <li><h3>Know what is below the surface</h3><p>C code is just text, and the compiler turns it into an executable. I want to know what happens in between, not only the result.</p></li>
+        <li><h3>Debug with evidence</h3><p>Read the stack trace, the core dump and the valgrind report. Find the cause first, then change the code.</p></li>
+        <li><h3>Prefer read-only objects</h3><p>Always prefer read-only objects. They never break concurrency.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="built" data-w="approach">
     <div class="wrap">
       <div class="row-head">
-        <h2>More from the channel</h2>
-        <a class="more" href="https://www.youtube.com/@HirschDaniel/videos">All 222 videos →</a>
+        <h2>Built from a blank file</h2>
+        <a class="more" href="https://www.youtube.com/@HirschDaniel/videos">All <span data-stat="videos">222</span> videos on YouTube</a>
       </div>
-      <ul class="grid">
-        <li><a class="vid" href="https://www.youtube.com/watch?v=2kxI85hFj24"><div class="shot"><img src="/img/v/2kxI85hFj24.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Reviewing a Database Concurrency PR</h3><p>236K views</p></a></li>
-        <li><a class="vid" href="https://www.youtube.com/watch?v=sw26Ptkdhuc"><div class="shot"><img src="/img/v/sw26Ptkdhuc.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Coding a Keylogger in Raw C, No Libraries</h3><p>115K views</p></a></li>
-        <li><a class="vid" href="https://www.youtube.com/watch?v=2MJOzYIMTHA"><div class="shot"><img src="/img/v/2MJOzYIMTHA.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Coding My First Linux Kernel Driver in C</h3><p>81K views</p></a></li>
-        <li><a class="vid" href="https://www.youtube.com/watch?v=WmZi1yrOD0Q"><div class="shot"><img src="/img/v/WmZi1yrOD0Q.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Coding an HTTP Server in C</h3><p>74K views</p></a></li>
-        <li><a class="vid" href="https://www.youtube.com/watch?v=JKHmXbCH7vE"><div class="shot"><img src="/img/v/JKHmXbCH7vE.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Coding on NVIDIA GPUs with CUDA C</h3><p>66K views</p></a></li>
-        <li><a class="vid" href="https://www.youtube.com/watch?v=Jv4EbpY2L20"><div class="shot"><img src="/img/v/Jv4EbpY2L20.webp" width="800" height="450" alt="" loading="lazy"></div><h3>Assembly Coding from Scratch</h3><p>40K views</p></a></li>
+      <ul class="built">
+        <li><a href="https://www.youtube.com/watch?v=2BLRLuczykM"><img src="/img/v/2BLRLuczykM.webp" width="320" height="180" alt="" loading="lazy"><span><b>Ray tracer</b><small>C, SDL</small></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.youtube.com/watch?v=WmZi1yrOD0Q"><img src="/img/v/WmZi1yrOD0Q.webp" width="320" height="180" alt="" loading="lazy"><span><b>HTTP server</b><small>C, POSIX sockets</small></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.youtube.com/watch?v=sItRLFjbqvo"><img src="/img/v/sItRLFjbqvo.webp" width="320" height="180" alt="" loading="lazy"><span><b>Image viewer</b><small>C, SDL</small></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.youtube.com/watch?v=2MJOzYIMTHA"><img src="/img/v/2MJOzYIMTHA.webp" width="320" height="180" alt="" loading="lazy"><span><b>Linux kernel driver</b><small>C, kernel module</small></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.youtube.com/watch?v=2kxI85hFj24"><img src="/img/v/2kxI85hFj24.webp" width="320" height="180" alt="" loading="lazy"><span><b>Key-value database</b><small>Python, open source, concurrency review</small></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.youtube.com/watch?v=JKHmXbCH7vE"><img src="/img/v/JKHmXbCH7vE.webp" width="320" height="180" alt="" loading="lazy"><span><b>GPU programs</b><small>CUDA C</small></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.youtube.com/watch?v=Jv4EbpY2L20"><img src="/img/v/Jv4EbpY2L20.webp" width="320" height="180" alt="" loading="lazy"><span><b>Hello world with raw syscalls</b><small>x86-64 assembly</small></span><i aria-hidden="true">↗</i></a></li>
+        <li><a href="https://www.youtube.com/watch?v=FkEh4B5CKfI"><img src="/img/v/FkEh4B5CKfI.webp" width="320" height="180" alt="" loading="lazy"><span><b>Software crack</b><small>Reverse engineering</small></span><i aria-hidden="true">↗</i></a></li>
       </ul>
     </div>
   </section>
 
   <section class="course" id="course" data-w="course">
     <div class="wrap">
-      <a href="https://hirschdaniel.gumroad.com/l/c-programming" tabindex="-1" aria-hidden="true"><img class="cover" src="/img/course.webp" width="1000" height="562" alt="" loading="lazy"></a>
+      <a href="https://hirschdaniel.gumroad.com/l/c-programming" tabindex="-1" aria-hidden="true"><img class="cover" src="/img/course-1000.webp" srcset="/img/course-600.webp 600w, /img/course-1000.webp 1000w" sizes="(min-width: 900px) 50vw, 92vw" width="1000" height="562" alt="" loading="lazy"></a>
       <div>
         <h2>No-Nonsense C Programming</h2>
-        <p class="lead">Learn C from zero, clearly and practically. You work in the terminal with real programs and real tools, the same way I use C in my videos. No slides.</p>
+        <p class="lead">Learn C from zero, clearly and practically. You write real programs in the terminal, with real tools. This is the same approach that I use in all my C projects and videos. There are no slides and no toy examples.</p>
         <dl class="facts">
           <div><dt>12</dt><dd>video lessons with exercises</dd></div>
           <div><dt>20–60</dt><dd>minutes per lesson</dd></div>
@@ -111,30 +137,30 @@
         </ul>
         <div class="buy">
           <a class="btn dark" href="https://hirschdaniel.gumroad.com/l/c-programming">Get the course for $49</a>
-          <small>On Gumroad. You also get the course source code and all future lessons.</small>
+          <small>You get it on Gumroad, with the source code of the course and all future lessons.</small>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="end" id="contact" data-w="contact">
+  <section class="band end" id="contact" data-w="contact">
     <div class="wrap">
-      <div>
-        <h2>Support the channel</h2>
-        <p>The videos are free and stay free. If they help you, you can support the channel on Patreon. Supporters get the source code of my YouTube projects.</p>
-        <a class="btn pink" href="https://www.patreon.com/HirschDaniel">Support me on Patreon</a>
-      </div>
       <div>
         <h2>Contact</h2>
         <div class="me">
           <img src="/img/daniel.webp" width="88" height="88" alt="Daniel Hirsch" loading="lazy">
           <div>
-            <p>Questions, video ideas or business requests? Write to me:</p>
+            <p>Do you have a question about the course, an idea for a video or an engineering problem? Write to me:</p>
             <a class="mail" href="mailto:contact@hirschdaniel.com">contact@hirschdaniel.com</a>
           </div>
         </div>
         <div class="fpr"><span>GPG fingerprint</span>256A 7EFB 91EB B3F8 7FF0 5444 14FA DE18 DCE0 CF6A</div>
         <div class="links"><a href="/gpg/">GPG key</a><a href="/gpg/hirschdaniel.asc" download>Download .asc</a></div>
+      </div>
+      <div>
+        <h2>Support the videos</h2>
+        <p>The videos are free and will stay free. If they help you, you can support them on Patreon. Supporters get the source code of my YouTube projects.</p>
+        <a class="btn ghost" href="https://www.patreon.com/HirschDaniel">Support me on Patreon</a>
       </div>
     </div>
   </section>
@@ -143,7 +169,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 Daniel Hirsch</span>
-    <nav aria-label="Legal"><a href="/gpg/">GPG key</a><a href="/imprint/">Imprint</a></nav>
+    <nav aria-label="More"><a href="https://www.youtube.com/@HirschDaniel">YouTube</a><a href="/gpg/">GPG key</a><a href="/privacy/">Privacy</a><a href="/imprint/">Imprint</a></nav>
   </div>
 </footer>
 </body>

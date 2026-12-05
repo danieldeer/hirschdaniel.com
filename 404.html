@@ -26,17 +26,16 @@
       </ul>
     </nav>
     <span class="clock" aria-hidden="true"></span>
-    <a class="tab" href="https://www.youtube.com/@HirschDaniel">youtube</a>
   </div>
 </header>
 
-<main id="main" class="page">
+<main id="main" class="sub">
   <div class="wrap">
     <pre class="term"><b>daniel@io:~$</b> cd <span id="path">/that-page</span>
 <i>bash: cd: <span id="path2">/that-page</span>: No such file or directory</i></pre>
     <h1>Page not found</h1>
-    <p class="lead">The old blog and some other pages are gone. My videos, the C course and my contact details are on the home page.</p>
-    <div class="ctas"><a class="btn pink" href="/">Go to the home page</a><a class="btn ghost" href="https://www.youtube.com/@HirschDaniel">Watch on YouTube</a></div>
+    <p class="lead">I removed the old blog and some other pages. The home page has my approach, my C course and my contact details.</p>
+    <div class="ctas"><a class="btn pink" href="/">Go to the home page</a><a class="btn ghost" href="/#course">Learn C with my course</a></div>
   </div>
 </main>
 <script>{ let p = location.pathname; try { p = decodeURIComponent(p); } catch {} document.getElementById('path').textContent = p; document.getElementById('path2').textContent = p; }</script>
@@ -44,7 +43,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 Daniel Hirsch</span>
-    <nav aria-label="Legal"><a href="/gpg/">GPG key</a><a href="/imprint/">Imprint</a></nav>
+    <nav aria-label="More"><a href="https://www.youtube.com/@HirschDaniel">YouTube</a><a href="/gpg/">GPG key</a><a href="/privacy/">Privacy</a><a href="/imprint/">Imprint</a></nav>
   </div>
 </footer>
 </body>

@@ -23,7 +23,7 @@
   if (copy) copy.addEventListener('click', async () => {
     const text = document.getElementById(copy.dataset.copy).textContent;
     try { await navigator.clipboard.writeText(text); copy.textContent = 'Copied'; }
-    catch { copy.textContent = 'Copy failed, select the text'; }
+    catch { copy.textContent = 'Copy failed. Select the text manually.'; }
     setTimeout(() => { copy.textContent = 'Copy key'; }, 2500);
   });
 }
